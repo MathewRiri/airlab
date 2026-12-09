@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "AIRLAB | AI safety and security research, Nairobi",
+      "hasCanvas": false,
+      "bodyTextLen": 7333,
+      "bodyTextHash": "b24a9598d17a92813c0fc6910094923f330db1836199e5b2d52a6821beb0b5f2",
+      "bodyTextPrefix": "Skip to content AIRLAB NAIROBI Research Public sector Programmes",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "AIRLAB | AI safety and security research, Nairobi",
+      "hasCanvas": false,
+      "bodyTextLen": 7263,
+      "bodyTextHash": "d5db0f419180aaefddfcdb6996994c62e86d5b1ea08081dde90cf19f4c50e85a",
+      "bodyTextPrefix": "Skip to content AIRLAB NAIROBI, KENYA · KENYA SCHOOL OF GOVERNME",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

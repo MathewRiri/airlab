@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="AIRLAB">
+  <rect width="32" height="32" rx="6" fill="#0A1A33"/>
+  <path fill="#FFFFFF" d="M16 5.2 6.2 25.2h4.05l1.55-3.85h8.4l1.55 3.85h4.05L16 5.2Zm-2.15 12.55 2.15-5.35 2.15 5.35h-4.3Z"/>
+  <rect x="7" y="26.4" width="18" height="2.2" fill="#00B0F0"/>
+</svg>
